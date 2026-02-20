@@ -1,0 +1,28 @@
+
+body{
+ background-image: url("Images/Metroman.webp");
+ background-size: 100px;
+ background-position: top;
+ background-color: black;
+ animation: Joshua 100s linear infinite
+}
+@keyframes Joshua {
+  from {background-position: top left;}
+  to {background-position: bottom right;}
+}
+b{
+  color: rgb(174, 0, 255);
+  font-size: 50px;
+}
+h1{
+color: rgb(174, 0, 255);
+font-size: 150px;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+h2{
+color: rgb(174, 0, 255);
+}
+img{
+    border-radius: 50px;
+    box-shadow: 30px black;
+}

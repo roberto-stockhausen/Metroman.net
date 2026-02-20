@@ -1,0 +1,31 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Style.css">
+    <title>Metroman's Website</title>
+}
+</head>
+
+
+<body>
+<header> 
+<h1> <center> Site do Metroman <center> <h1>
+</header> 
+<main> 
+<div> 
+ <img src="Images/MetroRizz.webp" height="320px">   
+  <img src="Images/MetroCitizen.jpg" height="320px">  
+   <img src="Images/Metroguy.webp" height="320px"> 
+   <img src="Images/MetroLook.jpg" height="320px"> 
+<div>
+  <div>
+<b> O herói de Metro City </b>
+  <div>
+
+</main>
+<footer> 
+<h2> Nenhum direito reservado - Roberto Hille <h2>
+</footer>
+</body>
+</html>
